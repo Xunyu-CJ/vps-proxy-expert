@@ -1,0 +1,20 @@
+# Sensitive local setup
+proxy-setup-info.txt
+.proxy-keys.txt
+*.pem
+*.key
+*reality*.yaml
+*flclash*.yaml
+*clash*.yaml
+
+# Local experiments and generated reports
+_sandbox/
+reports/*.csv
+reports/*.log
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+

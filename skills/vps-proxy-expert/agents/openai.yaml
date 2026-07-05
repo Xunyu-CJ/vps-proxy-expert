@@ -1,0 +1,4 @@
+interface:
+  display_name: "VPS Proxy Expert"
+  short_description: "Deploy VPS proxy with FlClash"
+  default_prompt: "帮我搭建一个个人代理 VPS：先检查我提供的服务器信息和线路质量，通过后接管 SSH 部署 sing-box + VLESS Reality，生成 FlClash 配置，并带我完成验收和安全加固。"
