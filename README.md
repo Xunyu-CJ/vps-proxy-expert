@@ -9,7 +9,7 @@
   -> FlClash / Mihomo
   -> VLESS Reality 加密隧道
   -> 境外 VPS
-  -> Google / YouTube / GitHub / Claude / ChatGPT
+  -> 国内访问Google / YouTube / GitHub / Claude / ChatGPT
 ```
 
 智能体可以接管这些步骤：
